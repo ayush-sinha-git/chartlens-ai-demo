@@ -141,3 +141,8 @@ output_data/          # generated JSON/CSV/XLSX (gitignored)
 - `needs_human_review` / `is_financial_visual` / `missing_elements` are the
   model's self-assessment; always spot-check a sample before relying on it
   unsupervised.
+
+## Contact
+### Ayush Sinha
+Email: ayush.sinha786@gmail.com
+Linkedin: https://www.linkedin.com/in/ayush-sinha-207717105/
