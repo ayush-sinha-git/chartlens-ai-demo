@@ -143,6 +143,6 @@ output_data/          # generated JSON/CSV/XLSX (gitignored)
   unsupervised.
 
 ## Contact
-#### Ayush Sinha
+### Ayush Sinha
 - Email: ayush.sinha786@gmail.com
 - Linkedin: https://www.linkedin.com/in/ayush-sinha-207717105/
